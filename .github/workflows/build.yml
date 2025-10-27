@@ -37,7 +37,7 @@ jobs:
       run: haxe build-web.hxml
     
     - name: Upload web build
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v5
       with:
         name: web-build
         path: |
@@ -99,7 +99,7 @@ jobs:
       run: haxe build.hxml
     
     - name: Upload native build
-      uses: actions/upload-artifact@v4
+      uses: actions/upload-artifact@v5
       with:
         name: native-build-${{ matrix.os }}
         path: bin/game.hl
